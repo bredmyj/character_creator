@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DC-20 Character Creator</title>
+<meta name="claude:search" content="A step-by-step character creator for the DC-20 tabletop role-playing game. Enter player and character names, pick a martial class from a details box, then set its level, features, and maneuvers. Later pages cover ancestry, background, attributes, gear, and a preview and PDF download of the finished character sheet.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap" id="creator">
+  <h1>DC-20 Character Creator</h1>
+  <button type="button" class="secondary" id="libBtn">My characters</button>
+  <button type="button" class="secondary" id="newBtn">New character</button>
+  <ol class="track" id="track" aria-label="Creation steps"></ol>
+  <section class="sheet" id="page"></section>
+  <p class="intro" id="notes" style="margin-top: 1rem;"></p>
+</div>
+
+<main id="charSheet" class="wrap" hidden></main>
+
+<footer class="actions" id="footerBar">
+  <div class="bar">
+    <button type="button" class="secondary" id="back">Back</button>
+    <button type="button" id="next">Next</button>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="dialog" id="dialog" role="dialog" aria-modal="true" aria-labelledby="dlg-title"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
